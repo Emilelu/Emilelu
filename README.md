@@ -19,33 +19,13 @@
 
 ## Selected work
 
-<a href="https://github.com/Emilelu/Hackintosh-EFI-Legion5-15ARH05-R7000-2020"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-hackintosh-phone-en-dark.png">
-  <source media="(max-width: 600px)" srcset="assets/work-hackintosh-phone-en-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/work-hackintosh-en-dark.png">
-  <img src="assets/work-hackintosh-en-light.png" width="100%" alt="Hackintosh · OpenCore EFI — macOS 15 / 26 on the R7000 2020 (Legion 5 15ARH05). NVIDIA GTX 1650 dGPU-only, macOS 15 Sequoia and 26 Tahoe, AirDrop working. View repository.">
-</picture></a>
+<a href="https://github.com/Emilelu/Hackintosh-EFI-Legion5-15ARH05-R7000-2020"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-hackintosh-phone-en-dark.png"><source media="(max-width: 600px)" srcset="assets/work-hackintosh-phone-en-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/work-hackintosh-en-dark.png"><img src="assets/work-hackintosh-en-light.png" width="100%" alt="Hackintosh · OpenCore EFI — macOS 15 / 26 on the R7000 2020 (Legion 5 15ARH05). NVIDIA GTX 1650 dGPU-only, macOS 15 Sequoia and 26 Tahoe, AirDrop working. View repository."></picture></a>
 
-<a href="https://github.com/Emilelu/Project-Banager"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-pbm-phone-en-dark.png">
-  <source media="(max-width: 600px)" srcset="assets/work-pbm-phone-en-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/work-pbm-en-dark.png">
-  <img src="assets/work-pbm-en-light.png" width="100%" alt="PBM · Single-file web app — every anime you follow, in one HTML file. SQLite in the browser: weekly calendar, progress, ratings, Excel import/export. View repository.">
-</picture></a>
+<a href="https://github.com/Emilelu/Project-Banager"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-pbm-phone-en-dark.png"><source media="(max-width: 600px)" srcset="assets/work-pbm-phone-en-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/work-pbm-en-dark.png"><img src="assets/work-pbm-en-light.png" width="100%" alt="PBM · Single-file web app — every anime you follow, in one HTML file. SQLite in the browser: weekly calendar, progress, ratings, Excel import/export. View repository."></picture></a>
 
-<a href="https://github.com/Emilelu/ocat-plus-plus"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-ocat-phone-en-dark.png">
-  <source media="(max-width: 600px)" srcset="assets/work-ocat-phone-en-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/work-ocat-en-dark.png">
-  <img src="assets/work-ocat-en-light.png" width="100%" alt="OCAT++ · Browser SQLite — sentences from your collection, exported to Anki. Single-file React app: direct SQLite, kana readings, word lookup, CSV / Anki export, phone sync. View repository.">
-</picture></a>
+<a href="https://github.com/Emilelu/ocat-plus-plus"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-ocat-phone-en-dark.png"><source media="(max-width: 600px)" srcset="assets/work-ocat-phone-en-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/work-ocat-en-dark.png"><img src="assets/work-ocat-en-light.png" width="100%" alt="OCAT++ · Browser SQLite — sentences from your collection, exported to Anki. Single-file React app: direct SQLite, kana readings, word lookup, CSV / Anki export, phone sync. View repository."></picture></a>
 
-<a href="https://github.com/Emilelu/lenovo-dmi-rescue"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-dmi-phone-en-dark.png">
-  <source media="(max-width: 600px)" srcset="assets/work-dmi-phone-en-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/work-dmi-en-dark.png">
-  <img src="assets/work-dmi-en-light.png" width="100%" alt="BIOS Rescue · Python CLI — get DMI back after a bad BIOS flash. Move MTM, serial, UUID and OA3 key from an old backup to a bricked machine — SPI splice or UEFI scripts. View repository.">
-</picture></a>
+<a href="https://github.com/Emilelu/lenovo-dmi-rescue"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-dmi-phone-en-dark.png"><source media="(max-width: 600px)" srcset="assets/work-dmi-phone-en-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/work-dmi-en-dark.png"><img src="assets/work-dmi-en-light.png" width="100%" alt="BIOS Rescue · Python CLI — get DMI back after a bad BIOS flash. Move MTM, serial, UUID and OA3 key from an old backup to a bricked machine — SPI splice or UEFI scripts. View repository."></picture></a>
 
 **Try them online:** [PBM](https://emilelu.github.io/Project-Banager/?utm_source=github&utm_medium=profile) · [OCAT++](https://emilelu.github.io/ocat-plus-plus/?utm_source=github&utm_medium=profile) · [Bunpō · Japanese grammar](https://emilelu.github.io/BunpoNotes/?utm_source=github&utm_medium=profile) · [日本語ノート](https://emilelu.github.io/nihongo/?utm_source=github&utm_medium=profile)
 

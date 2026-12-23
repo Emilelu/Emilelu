@@ -4,7 +4,7 @@
 
 # All repositories
 
-Every public, non-archived repository — 40 in total, forks included.
+Every public, non-archived repository — 39 in total, forks included.
 
 ## Hackintosh, EFI & GPU
 
@@ -18,8 +18,7 @@ Every public, non-archived repository — 40 in total, forks included.
 - **[NootedRed](https://github.com/Emilelu/NootedRed)** *(fork of ChefKissInc/NootedRed)* — AMD iGPU kext for macOS.
 - **[nv-dsc-handshake-fix](https://github.com/Emilelu/nv-dsc-handshake-fix)** — Byte-patch workaround for NVIDIA DisplayPort DSC cold-boot handshake failures (4K 100 / 120 / 152 Hz), with the full test history.
 - **[RealtekBTPatcher](https://github.com/Emilelu/RealtekBTPatcher)** — Realtek RTL8821CE Bluetooth fixes for macOS Tahoe (26.x): BLE HID pairing stall and power-off hang.
-- **[RealtekAirPortRTWFix](https://github.com/Emilelu/RealtekAirPortRTWFix)** — AirPortRTW 1.3.1 Beta 4 patched to keep Realtek Bluetooth coexistence (plus upstream TX fixes).
-- **[AirPort-RTW](https://github.com/Emilelu/AirPort-RTW)** *(fork of JoMei9019-real/AirPort-RTW)* — Native macOS IO80211 Wi-Fi driver for Realtek.
+- **[RealtekBluetoothFirmware](https://github.com/Emilelu/RealtekBluetoothFirmware)** *(fork of Nguyen12345tt/RealtekBluetoothFirmware)* — Realtek Bluetooth kernel extensions for macOS; branch `fix/rtl8821ce-tahoe-le-hid`.
 - **[BlueToolFixup-Fix26](https://github.com/Emilelu/BlueToolFixup-Fix26)** — BlueToolFixup with a macOS 26.7 compatibility fix.
 - **[ForbiddenItlwm](https://github.com/Emilelu/ForbiddenItlwm)** *(fork of retropineaple/ForbiddenItlwm)* — AirDrop on Intel Wi-Fi.
 - **[IntelBluetoothFirmware](https://github.com/Emilelu/IntelBluetoothFirmware)** *(fork of OpenIntelWireless/IntelBluetoothFirmware)* — Intel Bluetooth kernel extensions for macOS.

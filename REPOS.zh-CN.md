@@ -4,7 +4,7 @@
 
 # 全部仓库
 
-所有 public 且未 archive 的仓库，共 40 个（含 fork）。
+所有 public 且未 archive 的仓库，共 39 个（含 fork）。
 
 ## Hackintosh、EFI 与 GPU
 
@@ -18,8 +18,7 @@
 - **[NootedRed](https://github.com/Emilelu/NootedRed)** *(fork 自 ChefKissInc/NootedRed)* — macOS 的 AMD 核显 kext。
 - **[nv-dsc-handshake-fix](https://github.com/Emilelu/nv-dsc-handshake-fix)** — NVIDIA DisplayPort DSC 冷启动握手失败的字节补丁，附完整验证记录（4K 100 / 120 / 152 Hz）。
 - **[RealtekBTPatcher](https://github.com/Emilelu/RealtekBTPatcher)** — Realtek RTL8821CE 蓝牙在 macOS Tahoe（26.x）上的修复：BLE HID 配对卡死与开关挂起。
-- **[RealtekAirPortRTWFix](https://github.com/Emilelu/RealtekAirPortRTWFix)** — 修补 AirPortRTW 1.3.1 Beta 4 以保留 Realtek 蓝牙共存（并带上游 TX 修复）。
-- **[AirPort-RTW](https://github.com/Emilelu/AirPort-RTW)** *(fork 自 JoMei9019-real/AirPort-RTW)* — Realtek 的原生 macOS IO80211 Wi-Fi 驱动。
+- **[RealtekBluetoothFirmware](https://github.com/Emilelu/RealtekBluetoothFirmware)** *(fork 自 Nguyen12345tt/RealtekBluetoothFirmware)* — Realtek 蓝牙内核扩展（macOS）；分支 `fix/rtl8821ce-tahoe-le-hid`。
 - **[BlueToolFixup-Fix26](https://github.com/Emilelu/BlueToolFixup-Fix26)** — 加了 macOS 26.7 兼容修复的 BlueToolFixup。
 - **[ForbiddenItlwm](https://github.com/Emilelu/ForbiddenItlwm)** *(fork 自 retropineaple/ForbiddenItlwm)* — 让 Intel Wi-Fi 支持 AirDrop。
 - **[IntelBluetoothFirmware](https://github.com/Emilelu/IntelBluetoothFirmware)** *(fork 自 OpenIntelWireless/IntelBluetoothFirmware)* — Intel 蓝牙内核扩展。

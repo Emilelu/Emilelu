@@ -51,7 +51,7 @@
 
 ## More
 
-- **[All repositories](REPOS.md)** — every public, non-archived repository, 40 in total, forks included.
+- **[All repositories](REPOS.md)** — every public, non-archived repository, 39 in total, forks included.
 - **[Things you can copy](TOOLS.md)** — kexts, patches and notes you can reuse.
 - **[How I work & timeline](ABOUT.md)** — the method and the milestones.
 

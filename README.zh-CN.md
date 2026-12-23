@@ -51,7 +51,7 @@
 
 ## 更多
 
-- **[全部仓库](REPOS.zh-CN.md)** — 所有 public 且未 archive 的仓库，共 40 个（含 fork）。
+- **[全部仓库](REPOS.zh-CN.md)** — 所有 public 且未 archive 的仓库，共 39 个（含 fork）。
 - **[可以直接拿去用的](TOOLS.zh-CN.md)** — 可以复用的 kext、补丁与笔记。
 - **[我的做法与时间线](ABOUT.zh-CN.md)** — 方法，和几个节点。
 

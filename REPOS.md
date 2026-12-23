@@ -4,24 +4,26 @@
 
 # All repositories
 
-Every public, non-archived repository — 39 in total, forks included.
+Every public, non-archived repository — 33 in total, forks included.
+
+## Indexes
+
+- **[macos-kexts](https://github.com/Emilelu/macos-kexts)** — Index of macOS kext and driver repositories.
+- **[hardware-notes](https://github.com/Emilelu/hardware-notes)** — Index of hardware notes: Android boxes, routers, Windows compatibility.
 
 ## Hackintosh, EFI & GPU
 
-- **[Hackintosh-EFI-Lenovo-Legion-R7000-2020-Legion5-15ARH05-Ryzen-7-4800H](https://github.com/Emilelu/Hackintosh-EFI-Lenovo-Legion-R7000-2020-Legion5-15ARH05-Ryzen-7-4800H)** — OpenCore EFI for the Lenovo Legion R7000 2020 (Legion 5 15ARH05, Ryzen 7 4800H): macOS 15 / 26, NVIDIA GTX 1650 dGPU-only, AirDrop. ★ 11
+- **[Hackintosh-EFI-Legion5-15ARH05-R7000-2020](https://github.com/Emilelu/Hackintosh-EFI-Legion5-15ARH05-R7000-2020)** — OpenCore EFI for the Lenovo Legion R7000 2020 (Legion 5 15ARH05, Ryzen 7 4800H): macOS 15 / 26, NVIDIA GTX 1650 dGPU-only, AirDrop. ★ 11
 - **[Hackintosh-EFI-HP-15s-dy0xxx](https://github.com/Emilelu/Hackintosh-EFI-HP-15s-dy0xxx)** — OpenCore EFI and technical notes for the HP 15s-dy0xxx (i7-8565U / UHD 620) on macOS Tahoe 26.7.2.
 - **[Hackintosh-EFI-Lenovo-ZHAOYANG-E43A](https://github.com/Emilelu/Hackintosh-EFI-Lenovo-ZHAOYANG-E43A)** — Lenovo ZHAOYANG E43A hackintosh: Legacy BIOS → OpenDuet → OpenCore 1.0.8, multi-boot Windows + Lion 10.7 / El Capitan 10.11.
 - **[amdxhci-preflight](https://github.com/Emilelu/amdxhci-preflight)** — Deterministic xHCI preflight for AMD hackintosh boot hangs: cleans firmware-left controller state, then hands the controller back to AppleUSBXHCIPCI.
 - **[PC611Probe](https://github.com/Emilelu/PC611Probe)** — SK hynix PC611 NVMe MSI-X compatibility fix for macOS 11–26.
-- **[PC711Probe](https://github.com/Emilelu/PC711Probe)** *(fork of hrx114514x/PC711Probe)* — Lilu plugin fixing SK hynix PC711 / BC711 NVMe kernel panics on macOS 11–15.
 - **[nvidia-macos-driver](https://github.com/Emilelu/nvidia-macos-driver)** *(fork of nullmoth/nvidia-macos-driver)* — Metal driver for NVIDIA GeForce cards on macOS Sequoia; the R7000 / GTX 1650 work lives on `feat/r7000-vram-mode6`.
-- **[NootedRed](https://github.com/Emilelu/NootedRed)** *(fork of ChefKissInc/NootedRed)* — AMD iGPU kext for macOS.
 - **[nv-dsc-handshake-fix](https://github.com/Emilelu/nv-dsc-handshake-fix)** — Byte-patch workaround for NVIDIA DisplayPort DSC cold-boot handshake failures (4K 100 / 120 / 152 Hz), with the full test history.
 - **[RealtekBTPatcher](https://github.com/Emilelu/RealtekBTPatcher)** — Realtek RTL8821CE Bluetooth fixes for macOS Tahoe (26.x): BLE HID pairing stall and power-off hang.
 - **[RealtekBluetoothFirmware](https://github.com/Emilelu/RealtekBluetoothFirmware)** *(fork of Nguyen12345tt/RealtekBluetoothFirmware)* — Realtek Bluetooth kernel extensions for macOS; branch `fix/rtl8821ce-tahoe-le-hid`.
 - **[BlueToolFixup-Fix26](https://github.com/Emilelu/BlueToolFixup-Fix26)** — BlueToolFixup with a macOS 26.7 compatibility fix.
 - **[ForbiddenItlwm](https://github.com/Emilelu/ForbiddenItlwm)** *(fork of retropineaple/ForbiddenItlwm)* — AirDrop on Intel Wi-Fi.
-- **[IntelBluetoothFirmware](https://github.com/Emilelu/IntelBluetoothFirmware)** *(fork of OpenIntelWireless/IntelBluetoothFirmware)* — Intel Bluetooth kernel extensions for macOS.
 - **[BrcmPatchRAM](https://github.com/Emilelu/BrcmPatchRAM)** *(fork of acidanthera/BrcmPatchRAM)* — Broadcom RAMUSB Bluetooth firmware upload kext for macOS.
 
 ## Firmware, BIOS & hardware notes
@@ -48,22 +50,14 @@ Every public, non-archived repository — 39 in total, forks included.
 
 ## DeepSeek Harness & plugins
 
+- **[dsh-experiments](https://github.com/Emilelu/dsh-experiments)** — DSH experiments archive: 6 archived DeepSeek Harness repositories with full git history.
 - **[dsh-lean-seed](https://github.com/Emilelu/dsh-lean-seed)** — DSH plugin: trim old turns' stream deltas at session restore to cut Host heap use.
-- **[dsh-purge](https://github.com/Emilelu/dsh-purge)** *(fork of L1daye/dsh-purge)* — Merged DSH build based on 1.17.1.
-- **[awesome-dsh-plugin](https://github.com/Emilelu/awesome-dsh-plugin)** *(fork of awesome-dsh-plugin/awesome-dsh-plugin)* — A curated list of DeepSeek Harness plugins.
-- **[plugins](https://github.com/Emilelu/plugins)** *(fork of magpie-community/plugins)* — Community-maintained OpenCode provider plugins for coding-plan subscriptions.
-- **[magpie-plugin-xingchi](https://github.com/Emilelu/magpie-plugin-xingchi)** *(fork of 2228293026/magpie-plugin-xingchi)* — Magpie Xingchi plugin: browser login, multi-account, auto check-in, quota tracking, OpenAI Responses.
 - **[raccoon-daily-claim](https://github.com/Emilelu/raccoon-daily-claim)** — SenseTime Raccoon daily 300-point auto claim: magpie plugin + Playwright sidecar.
 - **[wex-stale-group-cleanup](https://github.com/Emilelu/wex-stale-group-cleanup)** — Offline cleanup for stale per-chatroom red-packet configs in WeXposed (微X模块 2.43).
-- **[bili-toolkit](https://github.com/Emilelu/bili-toolkit)** *(fork of arisvia/bili-toolkit)* — Bilibili multi-account toolkit — roaming, soft logout keep-alive, VIP benefits, 4K / Dolby unlock.
 
 ## Creative
 
 - **[murasaki-himawari-mv](https://github.com/Emilelu/murasaki-himawari-mv)** — Fan-made animated MV remake of "Murasaki no Himawari": 66 shots in the original's pale watercolor style.
-
-## Other
-
-- **[netease-cloud-music](https://github.com/Emilelu/netease-cloud-music)** *(fork of chaunsin/netease-cloud-music)* — NetEase Cloud Music Go client; branch `fix/fansgroup-remaining-upgrade-joined-groups`.
 
 ## Profile
 

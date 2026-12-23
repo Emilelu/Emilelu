@@ -19,7 +19,7 @@
 
 ## Selected work
 
-<a href="https://github.com/Emilelu/Hackintosh-EFI-Lenovo-Legion-R7000-2020-Legion5-15ARH05-Ryzen-7-4800H"><picture>
+<a href="https://github.com/Emilelu/Hackintosh-EFI-Legion5-15ARH05-R7000-2020"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-hackintosh-phone-en-dark.png">
   <source media="(max-width: 600px)" srcset="assets/work-hackintosh-phone-en-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/work-hackintosh-en-dark.png">
@@ -51,7 +51,7 @@
 
 ## More
 
-- **[All repositories](REPOS.md)** — every public, non-archived repository, 39 in total, forks included.
+- **[All repositories](REPOS.md)** — every public, non-archived repository, 33 in total, forks included.
 - **[Things you can copy](TOOLS.md)** — kexts, patches and notes you can reuse.
 - **[How I work & timeline](ABOUT.md)** — the method and the milestones.
 

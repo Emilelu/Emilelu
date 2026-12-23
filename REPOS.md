@@ -4,14 +4,14 @@
 
 # All repositories
 
-Every public, non-archived repository — 33 in total, forks included.
+Every public, non-archived repository — 31 in total, forks included.
 
-The driver and hardware-note repositories live in the two indexes below.
+Driver and hardware-note repositories are grouped on two pages: [macOS kexts](KEXTS.md) and [Hardware notes](HARDWARE.md).
 
 ## Indexes
 
-- **[macos-kexts](https://github.com/Emilelu/macos-kexts)** — Index of macOS kext and driver repositories.
-- **[hardware-notes](https://github.com/Emilelu/hardware-notes)** — Index of hardware notes: Android boxes, routers, Windows compatibility.
+- **[macOS kexts](KEXTS.md)** — 8 kext / driver repositories, own and fork tracking, plus archived NootedRed.
+- **[Hardware notes](HARDWARE.md)** — 7 hardware notes: Android TV boxes, phones, routers, Windows compatibility.
 
 ## Hackintosh, EFI & GPU
 

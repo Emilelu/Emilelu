@@ -4,14 +4,14 @@
 
 # 全部仓库
 
-所有 public 且未 archive 的仓库，共 33 个（含 fork）。
+所有 public 且未 archive 的仓库，共 31 个（含 fork）。
 
-驱动与硬件笔记仓库收在下面两个索引里。
+驱动与硬件笔记仓库收在两个单独页面里：[macOS kexts](KEXTS.zh-CN.md)、[Hardware notes](HARDWARE.zh-CN.md)。
 
 ## 索引
 
-- **[macos-kexts](https://github.com/Emilelu/macos-kexts)** — macOS kext / 驱动仓库索引。
-- **[hardware-notes](https://github.com/Emilelu/hardware-notes)** — 硬件折腾笔记索引：Android 盒子、路由器、Windows 兼容性。
+- **[macOS kexts](KEXTS.zh-CN.md)** — 8 个 kext / 驱动仓库，含自建与 fork 跟踪，另有已归档的 NootedRed。
+- **[Hardware notes](HARDWARE.zh-CN.md)** — 7 个硬件折腾笔记：Android 盒子、手机、路由器、Windows 兼容性。
 
 ## Hackintosh、EFI 与 GPU
 

@@ -23,7 +23,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-hackintosh-phone-en-dark.png">
   <source media="(max-width: 600px)" srcset="assets/work-hackintosh-phone-en-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/work-hackintosh-en-dark.png">
-  <img src="assets/work-hackintosh-en-light.png" width="100%" alt="Hackintosh · OpenCore EFI — macOS 15 / 26 on the R7000 2020. NVIDIA GTX 1650 dGPU-only, macOS 15 Sequoia and 26 Tahoe, AirDrop working. View repository.">
+  <img src="assets/work-hackintosh-en-light.png" width="100%" alt="Hackintosh · OpenCore EFI — macOS 15 / 26 on the R7000 2020 (Legion 5 15ARH05). NVIDIA GTX 1650 dGPU-only, macOS 15 Sequoia and 26 Tahoe, AirDrop working. View repository.">
 </picture></a>
 
 <a href="https://github.com/Emilelu/Project-Banager"><picture>
@@ -49,12 +49,6 @@
 
 **Try them online:** [PBM](https://emilelu.github.io/Project-Banager/?utm_source=github&utm_medium=profile) · [OCAT++](https://emilelu.github.io/ocat-plus-plus/?utm_source=github&utm_medium=profile) · [Bunpō · Japanese grammar](https://emilelu.github.io/BunpoNotes/?utm_source=github&utm_medium=profile) · [日本語ノート](https://emilelu.github.io/nihongo/?utm_source=github&utm_medium=profile)
 
-## More
-
-- **[All repositories](REPOS.md)** — every public, non-archived repository, 33 in total, forks included.
-- **[Things you can copy](TOOLS.md)** — kexts, patches and notes you can reuse.
-- **[How I work & timeline](ABOUT.md)** — the method and the milestones.
-
 ---
 
-<sub>Images and figures come from the linked repositories; last checked 2026-12-23.</sub>
+<sub>Images and figures come from the linked repositories; last checked 2026-12-24.</sub>

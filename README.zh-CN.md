@@ -23,7 +23,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-hackintosh-phone-zh-dark.png">
   <source media="(max-width: 600px)" srcset="assets/work-hackintosh-phone-zh-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/work-hackintosh-zh-dark.png">
-  <img src="assets/work-hackintosh-zh-light.png" width="100%" alt="Hackintosh · OpenCore EFI —— R7000 2020 上的 macOS 15 / 26。NVIDIA GTX 1650 独显直连，支持 macOS 15 Sequoia 与 26 Tahoe，AirDrop 可用。查看仓库。">
+  <img src="assets/work-hackintosh-zh-light.png" width="100%" alt="Hackintosh · OpenCore EFI —— R7000 2020（Legion 5 15ARH05）上的 macOS 15 / 26。NVIDIA GTX 1650 独显直连，支持 macOS 15 Sequoia 与 26 Tahoe，AirDrop 可用。查看仓库。">
 </picture></a>
 
 <a href="https://github.com/Emilelu/Project-Banager"><picture>
@@ -49,12 +49,6 @@
 
 **在线试用：** [PBM](https://emilelu.github.io/Project-Banager/?utm_source=github&utm_medium=profile) · [OCAT++](https://emilelu.github.io/ocat-plus-plus/?utm_source=github&utm_medium=profile) · [Bunpō · 日语语法](https://emilelu.github.io/BunpoNotes/?utm_source=github&utm_medium=profile) · [日本語ノート](https://emilelu.github.io/nihongo/?utm_source=github&utm_medium=profile)
 
-## 更多
-
-- **[全部仓库](REPOS.zh-CN.md)** — 所有 public 且未 archive 的仓库，共 33 个（含 fork）。
-- **[可以直接拿去用的](TOOLS.zh-CN.md)** — 可以复用的 kext、补丁与笔记。
-- **[我的做法与时间线](ABOUT.zh-CN.md)** — 方法，和几个节点。
-
 ---
 
-<sub>截图与数字来自对应仓库；最近核对：2026-12-23。</sub>
+<sub>截图与数字来自对应仓库；最近核对：2026-12-24。</sub>

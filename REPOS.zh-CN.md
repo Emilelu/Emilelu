@@ -44,7 +44,6 @@
 - **[mondrian-hyperos4-omk-alwaysstrong](https://github.com/Emilelu/mondrian-hyperos4-omk-alwaysstrong)** — Redmi K60（mondrian）HyperOS 4 / Android 17：OhMyKeymint + AlwaysStrong/PIF + HMA 配置存档（脱敏公开版）。
 - **[dm1016-rtd1195-android-optimization](https://github.com/Emilelu/dm1016-rtd1195-android-optimization)** — 大麦盒子 DM1016（Realtek RTD1195）Android 4.4 优化与逆向记录。
 - **[k62-a31s-android-optimization](https://github.com/Emilelu/k62-a31s-android-optimization)** — 嘉视丽 K62（Allwinner A31s）Android 4.4.2 盒子优化：性能、ADB、root shell、Kodi 修复、系统精简。
-- **[MagiskOnWSA](https://github.com/Emilelu/MagiskOnWSA)** *(fork)* — 把 Magisk root 与 Google Apps（OpenGApps）集成进 Windows Subsystem for Android。
 - **[redmi-ax3000-immortalwrt-nss](https://github.com/Emilelu/redmi-ax3000-immortalwrt-nss)** — Redmi AX3000（RA81）刷 ImmortalWrt NSS 的完整记录与脱敏配置模板。
 - **[mi-r3-lede-ci](https://github.com/Emilelu/mi-r3-lede-ci)** — 小米路由器 R3（MT7620A NAND）Lean LEDE 的 GitHub Actions 构建。
 
@@ -62,6 +61,10 @@
 ## 创作
 
 - **[murasaki-himawari-mv](https://github.com/Emilelu/murasaki-himawari-mv)** — 《紫色の向日葵》同人动画 MV 重制：66 镜，沿用原插画的苍白水彩风格。
+
+## 其他
+
+- **[netease-cloud-music](https://github.com/Emilelu/netease-cloud-music)** *(fork 自 chaunsin/netease-cloud-music)* — 网易云音乐 Golang 客户端；分支 `fix/fansgroup-remaining-upgrade-joined-groups`。
 
 ## 本仓库
 

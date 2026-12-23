@@ -44,7 +44,6 @@ Every public, non-archived repository — 40 in total, forks included.
 - **[mondrian-hyperos4-omk-alwaysstrong](https://github.com/Emilelu/mondrian-hyperos4-omk-alwaysstrong)** — Redmi K60 (mondrian) HyperOS 4 / Android 17: OhMyKeymint + AlwaysStrong/PIF + HMA configuration archive (sanitized public copy).
 - **[dm1016-rtd1195-android-optimization](https://github.com/Emilelu/dm1016-rtd1195-android-optimization)** — 大麦盒子 DM1016 (Realtek RTD1195) Android 4.4 optimization and reverse-engineering notes.
 - **[k62-a31s-android-optimization](https://github.com/Emilelu/k62-a31s-android-optimization)** — 嘉视丽 K62 (Allwinner A31s) Android 4.4.2 TV box optimization: performance, ADB, root shell, Kodi fix, debloat.
-- **[MagiskOnWSA](https://github.com/Emilelu/MagiskOnWSA)** *(fork)* — Magisk root and Google Apps (OpenGApps) integrated into Windows Subsystem for Android.
 - **[redmi-ax3000-immortalwrt-nss](https://github.com/Emilelu/redmi-ax3000-immortalwrt-nss)** — Redmi AX3000 (RA81) ImmortalWrt NSS flashing and tuning notes, with sanitized config templates.
 - **[mi-r3-lede-ci](https://github.com/Emilelu/mi-r3-lede-ci)** — GitHub Actions build for Lean LEDE on Xiaomi Mi Router R3 (MT7620A NAND).
 
@@ -62,6 +61,10 @@ Every public, non-archived repository — 40 in total, forks included.
 ## Creative
 
 - **[murasaki-himawari-mv](https://github.com/Emilelu/murasaki-himawari-mv)** — Fan-made animated MV remake of "Murasaki no Himawari": 66 shots in the original's pale watercolor style.
+
+## Other
+
+- **[netease-cloud-music](https://github.com/Emilelu/netease-cloud-music)** *(fork of chaunsin/netease-cloud-music)* — NetEase Cloud Music Go client; branch `fix/fansgroup-remaining-upgrade-joined-groups`.
 
 ## Profile
 

@@ -12,7 +12,6 @@ Emilelu's macOS kext / driver repositories. Each project is still its own reposi
 |---|---|
 | [amdxhci-preflight](https://github.com/Emilelu/amdxhci-preflight) | Preflight kext for AMD hackintosh xHCI boot hangs: puts the controller into a known state before `AppleUSBXHCIPCI` binds, then steps aside. |
 | [PC611Probe](https://github.com/Emilelu/PC611Probe) | SK hynix PC611 NVMe MSI-X interrupt fix for macOS 11–26. |
-| [RealtekBTPatcher](https://github.com/Emilelu/RealtekBTPatcher) | Realtek RTL8821CE Bluetooth fixes for macOS Tahoe (26.x): BLE HID pairing stall and power-off hang. |
 | [BlueToolFixup-Fix26](https://github.com/Emilelu/BlueToolFixup-Fix26) | BlueToolFixup with a macOS 26.7 compatibility fix. |
 
 ## Fork tracking
@@ -27,6 +26,7 @@ Emilelu's macOS kext / driver repositories. Each project is still its own reposi
 ## Archived
 
 - [NootedRed](https://github.com/Emilelu/NootedRed) — AMD iGPU kext for macOS (archived).
+- [RealtekBTPatcher](https://github.com/Emilelu/RealtekBTPatcher) — IntelBTPatcher fork with Realtek RTL8821CE LE HID fix (archived).
 
 ## Related
 

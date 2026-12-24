@@ -12,7 +12,6 @@ Emilelu 的 macOS kext / 驱动仓库索引。每个项目仍是独立仓库，�
 |---|---|
 | [amdxhci-preflight](https://github.com/Emilelu/amdxhci-preflight) | AMD 平台黑苹果 xHCI 开机卡死的 preflight kext：在 `AppleUSBXHCIPCI` 绑定前把控制器整理成确定初态，然后让位。 |
 | [PC611Probe](https://github.com/Emilelu/PC611Probe) | SK hynix PC611 NVMe 的 MSI-X 中断修复（macOS 11–26）。 |
-| [RealtekBTPatcher](https://github.com/Emilelu/RealtekBTPatcher) | Realtek RTL8821CE 蓝牙在 macOS Tahoe（26.x）上的修复：BLE HID 配对卡死与开关挂起。 |
 | [BlueToolFixup-Fix26](https://github.com/Emilelu/BlueToolFixup-Fix26) | BlueToolFixup 的 macOS 26.7 兼容修复。 |
 
 ## Fork 跟踪
@@ -27,6 +26,7 @@ Emilelu 的 macOS kext / 驱动仓库索引。每个项目仍是独立仓库，�
 ## 已归档
 
 - [NootedRed](https://github.com/Emilelu/NootedRed) — AMD 核显 kext（已归档）。
+- [RealtekBTPatcher](https://github.com/Emilelu/RealtekBTPatcher) — IntelBTPatcher 的 Realtek RTL8821CE LE HID 修复（已归档）。
 
 ## 相关
 

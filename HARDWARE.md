@@ -15,6 +15,10 @@ Emilelu's hardware tinkering notes. Each project is still its own repository —
 
 - [mondrian-hyperos4-omk-alwaysstrong](https://github.com/Emilelu/mondrian-hyperos4-omk-alwaysstrong) — Redmi K60 (mondrian) HyperOS 4 / Android 17: OhMyKeymint + AlwaysStrong/PIF + HMA configuration archive (sanitized public copy).
 
+## iOS devices
+
+- [ios-device-notes](https://github.com/Emilelu/ios-device-notes) — iPhone / iPad tinkering notes: per-task write-ups and sanitized files from the device agents.
+
 ## Routers
 
 - [redmi-ax3000-immortalwrt-nss](https://github.com/Emilelu/redmi-ax3000-immortalwrt-nss) — Redmi AX3000 (RA81) ImmortalWrt NSS flashing and tuning notes, with sanitized config templates.

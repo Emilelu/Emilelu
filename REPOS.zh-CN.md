@@ -11,7 +11,7 @@
 ## 索引
 
 - **[macOS kexts](KEXTS.zh-CN.md)** — 7 个 kext / 驱动仓库，含自建与 fork 跟踪，另有已归档的 NootedRed、RealtekBTPatcher。
-- **[Hardware notes](HARDWARE.zh-CN.md)** — 7 个硬件折腾笔记：Android 盒子、手机、路由器、Windows 兼容性。
+- **[Hardware notes](HARDWARE.zh-CN.md)** — 8 个硬件折腾笔记：Android 盒子、手机、iOS 设备、路由器、Windows 兼容性。
 
 ## Hackintosh、EFI 与 GPU
 
@@ -23,10 +23,6 @@
 ## 固件与 BIOS 救援
 
 - **[lenovo-dmi-rescue](https://github.com/Emilelu/lenovo-dmi-rescue)** — 刷坏 BIOS 后从旧备份找回联想 DMI（MTM / 序列号 / UUID / OA3 key）：编程器拼接或 UEFI 脚本原地写回，零依赖。
-
-## iOS 设备
-
-- **[ios-device-notes](https://github.com/Emilelu/ios-device-notes)** — iPhone / iPad 折腾笔记：每个任务的文档与脱敏文件。
 
 ## 网页工具
 

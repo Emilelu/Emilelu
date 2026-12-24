@@ -15,6 +15,10 @@ Emilelu 的硬件折腾笔记索引。每个项目仍是独立仓库，这里只
 
 - [mondrian-hyperos4-omk-alwaysstrong](https://github.com/Emilelu/mondrian-hyperos4-omk-alwaysstrong) — Redmi K60（mondrian）HyperOS 4 / Android 17：OhMyKeymint + AlwaysStrong/PIF + HMA 配置存档。
 
+## iOS 设备
+
+- [ios-device-notes](https://github.com/Emilelu/ios-device-notes) — iPhone / iPad 折腾笔记：每个任务的文档与脱敏文件。
+
 ## 路由器
 
 - [redmi-ax3000-immortalwrt-nss](https://github.com/Emilelu/redmi-ax3000-immortalwrt-nss) — Redmi AX3000（RA81）刷 ImmortalWrt NSS 的完整记录，附脱敏配置模板。

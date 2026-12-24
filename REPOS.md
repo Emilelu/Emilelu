@@ -11,7 +11,7 @@ Driver and hardware-note repositories are grouped on two pages: [macOS kexts](KE
 ## Indexes
 
 - **[macOS kexts](KEXTS.md)** — 7 kext / driver repositories, own and fork tracking, plus archived NootedRed and RealtekBTPatcher.
-- **[Hardware notes](HARDWARE.md)** — 7 hardware notes: Android TV boxes, phones, routers, Windows compatibility.
+- **[Hardware notes](HARDWARE.md)** — 8 hardware notes: Android TV boxes, phones, iOS devices, routers, Windows compatibility.
 
 ## Hackintosh, EFI & GPU
 
@@ -23,10 +23,6 @@ Driver and hardware-note repositories are grouped on two pages: [macOS kexts](KE
 ## Firmware & BIOS rescue
 
 - **[lenovo-dmi-rescue](https://github.com/Emilelu/lenovo-dmi-rescue)** — Recover Lenovo DMI (MTM / serial / UUID / OA3 key) after a bad BIOS flash — SPI splice or in-place UEFI scripts, zero dependencies.
-
-## iOS devices
-
-- **[ios-device-notes](https://github.com/Emilelu/ios-device-notes)** — iPhone / iPad tinkering notes: per-task write-ups and sanitized files from the device agents.
 
 ## Web tools
 

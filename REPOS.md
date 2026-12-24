@@ -10,7 +10,7 @@ Driver and hardware-note repositories are grouped on two pages: [macOS kexts](KE
 
 ## Indexes
 
-- **[macOS kexts](KEXTS.md)** — 7 kext / driver repositories, own and fork tracking, plus archived NootedRed and RealtekBTPatcher.
+- **[macOS kexts](KEXTS.md)** — 7 kext / driver repositories, own and fork tracking, plus archived NootedRed and RealtekBTPatcher-OLD.
 - **[Hardware notes](HARDWARE.md)** — 8 hardware notes: Android TV boxes, phones, iOS devices, routers, Windows compatibility.
 
 ## Hackintosh, EFI & GPU

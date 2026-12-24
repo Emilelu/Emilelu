@@ -26,7 +26,7 @@ Emilelu's macOS kext / driver repositories. Each project is still its own reposi
 ## Archived
 
 - [NootedRed](https://github.com/Emilelu/NootedRed) — AMD iGPU kext for macOS (archived).
-- [RealtekBTPatcher](https://github.com/Emilelu/RealtekBTPatcher) — IntelBTPatcher fork with Realtek RTL8821CE LE HID fix (archived).
+- [RealtekBTPatcher-OLD](https://github.com/Emilelu/RealtekBTPatcher-OLD) — IntelBTPatcher fork with Realtek RTL8821CE LE HID fix (archived).
 
 ## Related
 

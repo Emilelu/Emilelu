@@ -10,7 +10,7 @@
 
 ## 索引
 
-- **[macOS kexts](KEXTS.zh-CN.md)** — 7 个 kext / 驱动仓库，含自建与 fork 跟踪，另有已归档的 NootedRed、RealtekBTPatcher。
+- **[macOS kexts](KEXTS.zh-CN.md)** — 7 个 kext / 驱动仓库，含自建与 fork 跟踪，另有已归档的 NootedRed、RealtekBTPatcher-OLD。
 - **[Hardware notes](HARDWARE.zh-CN.md)** — 8 个硬件折腾笔记：Android 盒子、手机、iOS 设备、路由器、Windows 兼容性。
 
 ## Hackintosh、EFI 与 GPU

@@ -26,7 +26,7 @@ Emilelu 的 macOS kext / 驱动仓库索引。每个项目仍是独立仓库，�
 ## 已归档
 
 - [NootedRed](https://github.com/Emilelu/NootedRed) — AMD 核显 kext（已归档）。
-- [RealtekBTPatcher](https://github.com/Emilelu/RealtekBTPatcher) — IntelBTPatcher 的 Realtek RTL8821CE LE HID 修复（已归档）。
+- [RealtekBTPatcher-OLD](https://github.com/Emilelu/RealtekBTPatcher-OLD) — IntelBTPatcher 的 Realtek RTL8821CE LE HID 修复（已归档）。
 
 ## 相关
 
